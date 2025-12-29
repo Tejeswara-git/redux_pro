@@ -1,0 +1,165 @@
+* {
+  @import url("https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap");
+  font-family: "Dancing Script", cursive;
+}
+
+/* General styles */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Dancing Script", cursive;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+h1,
+h2 {
+  text-align: center;
+  color: #444;
+}
+
+/* Navbar styles */
+.nav-sec {
+  background-color: #4caf50;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+.nav-com,
+.nav-sub,
+.nav-like {
+  display: inline-block;
+  margin: 10px;
+  font-size: 18px;
+}
+
+/* Postdisplay styles */
+.displayform {
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 600px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.displayform img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+.btn-dis {
+  display: flex;
+  justify-content: space-around;
+  margin: 20px 0;
+}
+
+.btn-dis button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.btn-dis button:hover {
+  background-color: #45a049;
+}
+
+/* Form styles */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 0;
+}
+
+form label {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+form input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 80%;
+}
+
+form button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+form button:hover {
+  background-color: #45a049;
+}
+
+/* List styles */
+.show-lsit {
+  margin: 20px 0;
+}
+
+.show-lsit div {
+  padding: 10px;
+  margin: 5px 0;
+  background-color: #f1f1f1;
+  border-radius: 5px;
+  text-align: center;
+}
+
+/* Layout styles for sidebar */
+.layout {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin: 20px;
+}
+
+.main-content {
+  flex: 3;
+  margin-right: 20px;
+}
+
+.sidebar {
+  flex: 1;
+  background-color: #f1f1f1;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .btn-dis {
+    flex-direction: column;
+  }
+
+  .btn-dis button {
+    margin-bottom: 10px;
+  }
+
+  .layout {
+    flex-direction: column;
+  }
+
+  .main-content {
+    margin-right: 0;
+  }
+
+  .sidebar {
+    margin-top: 20px;
+  }
+}
